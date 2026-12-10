@@ -30,9 +30,12 @@ venv
 # Python Environments
 .venv
 .terraform
-.terraform.lock.hcl
 
 # Terraform
 *.tfvars
+
+# Do NOT ignore .terraform.lock.hcl — it is intentionally committed per
+# cloud-gov/private#3193 to pin provider plugin versions/hashes against
+# supply-chain tampering.
 
 .vscode
